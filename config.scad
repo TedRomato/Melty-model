@@ -1,0 +1,134 @@
+// config.scad
+// Configuration parameters
+
+// Dimensions
+BOTTOM_SHELL_HEIGHT = 1.8;
+TOP_SHELL_HEIGHT = BOTTOM_SHELL_HEIGHT;
+TOP_WALL_WIDTH = 1.6;
+
+BASE_RADIUS = 50;
+BOTTOM_WALL_WIDTH = 1;
+WALL_HEIGHT = 20;
+
+
+SWITCH_WIDTH = 10.5;
+SWITCH_LENGTH = 16.0;
+SWITCH_HEIGHT = 16;
+SWITCH_HOLE_RADIUS = 2;
+
+SWITCH_POS_X = 28.0;
+SWITCH_POS_Y = -26.5;
+SWITCH_ROT   = 135;
+
+
+BATTERY_WIDTH = 16.8;
+BATTERY_LENGTH = 45.7;
+BATTERY_HEIGHT = 14.0;
+BATTERY_BOTTOM_SUPPORT_Y_OFFSET = 5;
+
+
+GYRO_HEIGHT = 4;
+GYRO_LENGTH = 21.2;
+GYRO_WIDTH = 15.9;
+GYRO_MOUNT_DISTANCE = 16.0;
+GYRO_MOUNT_CENTER_OFFSET = 5.5;
+GYRO_MOUNT_RADIUS = 1.0;
+
+// Columns offset along Y (positive moves toward +Y)
+// Used for gyroscope mount columns + their surrounding walls.
+COLUMNS_OFFSET_Y = 2;
+
+ESP_POS_X = 1;   
+ESP_POS_Y = -33.4;   
+ESP_ROT   = 270;   
+
+ESP_LENGTH = 23.8;
+ESP_WIDTH  = 18.2;
+ESP_HEIGHT = 13.4;
+
+
+MOTOR_DRIVER_POS_X = 20; 
+MOTOR_DRIVER_POS_Y =27.5; 
+MOTOR_DRIVER_ROT   = 70; 
+
+MOTOR_DRIVER_WIDTH  = 13.0;
+MOTOR_DRIVER_LENGTH = 26;//24.2
+MOTOR_DRIVER_HEIGHT = 8; //5 
+
+
+REGULATOR_POS_X = -24;   
+REGULATOR_POS_Y = -28;   
+REGULATOR_ROT   = 135;   
+
+REGULATOR_WIDTH  = 20.1;
+REGULATOR_LENGTH = 10.6;
+REGULATOR_HEIGHT = 7;
+
+
+SQUASHED_REGION_SIZE = 30;
+WHEEL_HOLE_WIDTH = 30;
+WHEEL_HOLE_LENGTH = 30;
+CABLE_GAP = 4;
+
+// Wheel parameters
+WHEEL_RADIUS = 13.5;
+WHEEL_OUTER_WIDTH = 3;
+WHEEL_INNER_RADIUS = 5;
+WHEEL_MOTOR_SHAFT_RADIUS = 2.55;
+WHEEL_HEIGHT = 10;
+WHEEL_SPOKE_WIDTH = 2;
+WHEEL_POS_X = 20;
+WHEEL_POS_Y = 0;
+
+// Tyre (outer ring) parameters
+// A recess is cut from the wheel to make room for a separate tyre.
+// Recess outer radius is WHEEL_RADIUS; inner radius is WHEEL_RADIUS - TYRE_HEIGHT.
+TYRE_WIDTH = 6;
+TYRE_HEIGHT = 0.5;
+
+
+AXIS_MOUNT_HOLE_RADIUS = 2.7;
+SCREW_MOUNT_HOLE_RADIUS = 1.15;
+CLOSE_MOUNT_HOLE_DISTANCE = 5.8;
+FAR_MOUNT_HOLE_DISTANCE = 8.2;
+
+// Support columns
+SUPPORT_COLUMN_RADIUS = 2;
+
+// Screw holes in support columns
+SCREW_HEAD_RADIUS = 2.0;
+SCREW_HEAD_HEIGHT = 0.8;
+
+// Bottom connector column holes
+CONNECTOR_HOLE_RADIUS = 1.5;
+CONNECTOR_HOLE_HEIGHT = 4;
+
+// Connector columns (square)
+CONNECTOR_COLUMN_SIZE = 4.7;
+
+// Outer shell triangle columns (8-fold circular pattern)
+OUTER_TRI_COLUMN_SIZE = 0.8;
+OUTER_TRI_COLUMN_COUNT = 8;
+
+// LED through hole on positive Y
+LED_RADIUS = 1.5;
+LED_POS_X = 0;
+LED_POS_Y = 38;
+
+// led height
+LED_PADDING_HEIGHT = 4;
+
+// Weapon mount on outer wall
+WEAPON_LENGTH = 10;
+WEAPON_WIDTH = 20;
+
+// OpenSCAD overlap epsilon for clean boolean operations
+SOCKET_WALL_WIDTH = 1;
+SNUG_FIT_OFFSET = 0.2;
+EPSILON = 0.01;
+
+BEVEL_WIDTH=2;
+BEVEL_HEIGHT=2;
+
+// Render settings
+$fn = 256;
